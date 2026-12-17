@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="avatar.jpg" alt="绿菜花" width="200" />
+
 # 你好，我是 绿菜花 👋
 
 **计算机科学与技术 · 大四在读 ｜ 求职方向：Java 后端 / 全栈开发 ｜ 意向城市：杭州**
