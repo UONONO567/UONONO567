@@ -4,8 +4,6 @@
 
 # 你好，我是 绿菜花 👋
 
-**计算机科学与技术 · 大四在读 ｜ 求职方向：Java 后端 / 全栈开发 ｜ 意向城市：杭州**
-
 [![镜界摄影器材商城](https://img.shields.io/badge/%F0%9F%9A%80_%E9%95%9C%E7%95%8C%E6%91%84%E5%BD%B1%E5%99%A8%E6%9D%90%E5%95%86%E5%9F%8E-%E5%9C%A8%E7%BA%BF%E9%A2%84%E8%A7%88-0072ce?style=for-the-badge)](https://uonono567.github.io/BISHE/)
 [![RepoLens](https://img.shields.io/badge/%F0%9F%94%8D_RepoLens-%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-4d9fff?style=for-the-badge)](https://uonono567.github.io/UONONO/)
 [![Email](https://img.shields.io/badge/Email-2602709202%40qq.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2602709202@qq.com)
